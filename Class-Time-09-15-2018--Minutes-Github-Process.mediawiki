@@ -8,3 +8,4 @@
 **Future issue to handle- If user types in a movie already pulled from the theater "where do we point them to?"
 **Future issue to handle- If user types in a movie that has not yet been released "point them to a movie release date site"
 * Using rottentomatoes api to pull critic's ratings information.
+*separate movie search bar and zip code (2 search bars needed)
